@@ -18,6 +18,8 @@
         <a href="#equipos">Equipos</a>
         <a href="#fecha">Fecha</a>
         <a href="#estadisticas">Estadísticas</a>
+        <a href="#entrada">Entrada</a>
+        <a href="#registro">Registro</a>
         <a href="#jugadores">Jugadores</a>
       </nav>
     </div>
@@ -98,6 +100,110 @@
       </div>
     </section>
 
+    <section id="entrada" class="access-section container">
+      <div class="section-header">
+        <h2>Entrada a la plataforma</h2>
+        <p>Accede a tu cuenta para seguir equipos, administrar tu perfil y participar en la comunidad deportiva.</p>
+      </div>
+
+      <div class="access-layout">
+        <article class="access-panel">
+          <span class="card-label">Acceso rápido</span>
+          <h3>Elige cómo entrar</h3>
+          <p>Ingresa como aficionado, jugador, club o voluntario y personaliza tu experiencia dentro de la plataforma.</p>
+          <div class="access-actions">
+            <a class="btn btn-primary" href="#registro">Crear cuenta</a>
+            <a class="btn btn-secondary" href="#inicio">Explorar primero</a>
+          </div>
+        </article>
+
+        <article class="access-panel">
+          <h3>Iniciar sesión</h3>
+          <form class="access-form">
+            <label>
+              Correo electrónico
+              <input type="email" name="acceso-correo" placeholder="correo@ejemplo.com" />
+            </label>
+            <label>
+              Contraseña
+              <input type="password" name="acceso-contrasena" placeholder="Tu contraseña" />
+            </label>
+            <button class="btn btn-primary" type="submit">Entrar a la plataforma</button>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <section id="registro" class="registration-section container">
+      <div class="section-header">
+        <h2>Opciones de registro</h2>
+        <p>Elige la forma de unirte a la comunidad deportiva y recibe novedades, actividades y experiencias pensadas para ti.</p>
+      </div>
+
+      <div class="registration-grid">
+        <article class="registration-card featured-card">
+          <span class="card-label">Más popular</span>
+          <h3>Fan global</h3>
+          <p>Accede a noticias, partidos destacados y contenido exclusivo para vivir el Mundial al máximo.</p>
+          <ul>
+            <li>Boletín semanal</li>
+            <li>Alertas de partidos</li>
+            <li>Contenido exclusivo</li>
+          </ul>
+        </article>
+
+        <article class="registration-card">
+          <h3>Jugador amateur</h3>
+          <p>Ideal para quienes quieren compartir su perfil deportivo, torneos locales y progresos.</p>
+          <ul>
+            <li>Perfil personal</li>
+            <li>Retos deportivos</li>
+            <li>Ranking comunitario</li>
+          </ul>
+        </article>
+
+        <article class="registration-card">
+          <h3>Club o academia</h3>
+          <p>Conecta tu institución con una comunidad más grande y gana visibilidad entre aficionados y talentos.</p>
+          <ul>
+            <li>Difusión de eventos</li>
+            <li>Inscripción de equipos</li>
+            <li>Contacto directo</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="registration-form-card">
+        <h3>Completa tu registro</h3>
+        <p>Ingresa tus datos y selecciona la opción que mejor represente tu perfil deportivo.</p>
+
+        <form class="registration-form">
+          <label>
+            Nombre completo
+            <input type="text" name="nombre" placeholder="Tu nombre" />
+          </label>
+          <label>
+            Correo electrónico
+            <input type="email" name="correo" placeholder="correo@ejemplo.com" />
+          </label>
+          <label>
+            Tipo de registro
+            <select name="tipo-registro">
+              <option>Fan global</option>
+              <option>Jugador amateur</option>
+              <option>Club o academia</option>
+              <option>Voluntario deportivo</option>
+            </select>
+          </label>
+          <label>
+            Intereses deportivos
+            <textarea name="intereses" rows="4" placeholder="Fútbol, torneos locales, entrenamiento, comunidad..."></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Unirme a la comunidad</button>
+        </form>
+      </div>
+    </section>
+
     <section id="jugadores" class="player-section container">
       <div class="section-header">
         <h2>Estadísticas de jugadores</h2>
@@ -159,9 +265,9 @@
     <section class="footer-cta container">
       <div>
         <h2>Vive la experiencia del Mundial 2026</h2>
-        <p>Consulta los resultados, sigue a tus equipos favoritos y no te pierdas ningún gol.</p>
+        <p>Consulta los resultados, sigue a tus equipos favoritos, regístrate y no te pierdas ningún gol.</p>
       </div>
-      <a class="btn btn-primary" href="#inicio">Comenzar ahora</a>
+      <a class="btn btn-primary" href="#registro">Registrarme ahora</a>
     </section>
   </main>
 
